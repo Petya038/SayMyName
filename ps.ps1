@@ -6,15 +6,6 @@
 #  |___/                                        
 
 [CmdletBinding()]
-param(
-    [Parameter(Mandatory = $true)]
-    [ValidateScript({ -not [string]::IsNullOrWhiteSpace($_) })]
-    [string]$Token,
-
-    [Parameter(Mandatory = $true)]
-    [ValidateScript({ -not [string]::IsNullOrWhiteSpace($_) })]
-    [string]$ChatID
-)
 
 $basePath = "C:\Users\Public\Documents\scripts"
 $dumpFolder = "$basePath\$env:USERNAME-$(get-date -f yyyy-MM-dd)"
